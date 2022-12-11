@@ -1,7 +1,8 @@
 ## 1. 버블 정렬이란?
 
+## 2. 버블 정렬 의사코드
 
-## 3. 버블 정렬 구현코드
+## 3. 버블 정렬 구현
 
 ```javascript
 function bubblesSort(arr) {
