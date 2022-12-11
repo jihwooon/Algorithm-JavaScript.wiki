@@ -17,6 +17,18 @@
 
 
 ## 2. 단일 연결 리스트
+Node와 LinkedList라는 두 클래스를 구현한다.
+
+```javascript
+class Node {
+    constructor(value) {
+       this.value = value;
+       this.next = null;
+  }
+}
+
+```
+
 
 
 
