@@ -13,4 +13,4 @@ For other uses, see [Stack (disambiguation)](https://en.wikipedia.org/wiki/Stack
 최솟값이 어느 인덱스에 있는지 알고 있으면 그 인덱스 값과 패스스루를 통해 값을 교환합니다.  
 이 과정을 계속 반복합니다.
 
-## 3. 스택 정렬 구현
+## 3. 스택 구현
