@@ -55,13 +55,13 @@ LinkedList 클래스 내에 get 메서드를 추가 합니다.
 
 ```javascript
 function get(index) {
+    if(index < 0 || index >= this.length) return null;
     let current_node = this.head;
     let current_index = 0;
     while(current_index < index) {
       current_node = this.next;
       current_index++;
     }
-    if(index < 0 || index >= this.length) return null;
     return current_node;
 }
 
