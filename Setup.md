@@ -41,3 +41,55 @@ npx ttsc
 # WITH TS-NODE
 npx ts-node -C ttypescript
 ```
+
+vite
+Just open vite.config.ts file and assign typescript: ttsc property like below.
+
+For reference, don't forget configuring [tsconfig.json](https://github.com/samchon/typescript-json/wiki/Setup#tsconfigjson) file of above.
+
+```typescript
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import typescript from "@rollup/plugin-typescript";
+import ttsc from "ttypescript";
+
+// https://vitejs.dev/config/
+export default defineConfig({
+  plugins: [
+    react(),
+    typescript({
+      typescript: ttsc,
+    })
+  ]
+});
+```
+### webpack
+If you're using webpack with ts-loader, configure the webpack.config.js file like below.
+
+``` typescript
+const transform = require("typescript-json/lib/transform").default;
+
+module.exports = {
+    // I am hiding the rest of the webpack config
+    module: {
+        rules: [
+            {
+                test: /\.(ts|tsx)$/,
+                exclude: /node_modules/,
+                loader: 'ts-loader',
+                options: {
+                    getCustomTransformers: program => ({
+                        before: [transform(program)]
+                        // before: [
+                        //     transform(program, {
+                        //         functional: true,
+                        //         numeric: true
+                        // })
+                        // ]
+                    })
+                }
+            }
+        ]
+    }
+};
+```
