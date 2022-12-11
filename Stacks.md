@@ -1,5 +1,5 @@
 ## 1. 스택이란?
-스택은 선입후출을 가진 자료 구조 입니다. 위키 백과 사전에는 다음과 같이 스택을 정의 합니다.
+스택은 **선입후출**을 가진 자료 구조 입니다. 위키 백과 사전에는 다음과 같이 스택을 정의 합니다.
 
 > For the use of the term LIFO in accounting, see [LIFO (accounting)](https://en.wikipedia.org/wiki/LIFO_(accounting)). For the use of the term pushdown in strength training, see [Pushdown (exercise)](https://en.wikipedia.org/wiki/Pushdown_(exercise)).
 For other uses, see [Stack (disambiguation)](https://en.wikipedia.org/wiki/Stack_(disambiguation)).
