@@ -41,7 +41,7 @@ class SinglyLinkedList {
 
 ### 2.1 연결 리스트 읽기
 
-LinkedList 클래스 내에 read 메서드를 추가 합니다.
+LinkedList 클래스 내에 get 메서드를 추가 합니다.
 
 1. 노드에 인덱스를 넣고 메서드를 호출합니다.
 2. 현재 접근하고 있는 노드를 참조하여 `current_node`라는 변수를 생성합니다. 
