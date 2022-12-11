@@ -7,7 +7,7 @@
 > 알고리즘은 어떤 종류의 문제를 풀 수 있는 정확한 방법이며, 일련의 작업을 정확하게 정의해 놓은 규칙들입니다.
 
 * [삽입 정렬](https://github.com/jihwooon/Algorithm-JavaScript/wiki/Insert-Sort)
-* [선택 정렬]()
+* [선택 정렬](https://github.com/jihwooon/Algorithm-JavaScript/wiki/Selection-Sort)
 
 ##  Reference
 * [mozilla](https://developer.mozilla.org/ko/docs/Web/JavaScript)
