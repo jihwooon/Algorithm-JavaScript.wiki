@@ -3,7 +3,7 @@
 
 <h2>DataStructures</h2>
 <li><a href="https://github.com/jihwooon/Algorithm-JavaScript/wiki/LinkedList">Linked List</li>
-
+<li><a href="https://github.com/jihwooon/Algorithm-JavaScript/wiki/Stacks">Stacks</li>
 <h2>Algorithm</h2>
 <li><a href="https://github.com/jihwooon/Algorithm-JavaScript/wiki/Insert-Sort">Insert Sort</li>
 <li><a href="https://github.com/jihwooon/Algorithm-JavaScript/wiki/Selection-Sort">Selection Sort</li>
