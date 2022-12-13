@@ -67,7 +67,26 @@ function get(index) {
 
 
 ## 3. 이중 연결 리스트
- 
+**Node**와 **DoublyLinkedList**라는 두 클래스를 구현한다.
+```javascript
+class Node {
+  constructor(value) {
+     this.value = null;
+     this.next = null;
+     this.prev = null;
+  }
+}
+
+class DoubleyLinkedList {
+   constructor() {
+     this.head = null;
+     this.tail = null;
+     this.length = 0;
+  }
+}
+
+```
+
 ![doubleLinkedLists](https://user-images.githubusercontent.com/68071599/207394352-69a570ea-11fb-4382-8b45-d8a6d6a582cb.jpg)
 
 
