@@ -68,6 +68,8 @@ function get(index) {
 
 ## 3. 이중 연결 리스트
  
+![doubleLinkedLists](https://user-images.githubusercontent.com/68071599/207394352-69a570ea-11fb-4382-8b45-d8a6d6a582cb.jpg)
+
 
 
 ## Reference
