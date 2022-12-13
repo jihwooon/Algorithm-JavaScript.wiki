@@ -93,4 +93,4 @@ class DoubleyLinkedList {
 
 ## Reference
 [JavaScript Data Structures: Singly Linked List: Setup](https://dev.to/miku86/javascript-data-structures-singly-linked-list-setup-4950)  
-[JavaScript Data Structures: Singly Linked List: Unshift](https://dev.to/miku86/javascript-data-structures-singly-linked-list-unshift-97b)
+[JavaScript Data Structures: Doubly Linked List: Setup](https://dev.to/miku86/javascript-data-structures-doubly-linked-list-intro-and-setup-275b)
